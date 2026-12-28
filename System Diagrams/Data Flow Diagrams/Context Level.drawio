@@ -1,0 +1,157 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="6kptivWvTMyBE4Xbqv1D">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iTeLIF-KMcUNEGyNGY1x-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;/b&gt;ARGUS Flash Flood Alert System" vertex="1">
+          <mxGeometry height="100" width="161" x="270.5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="iTeLIF-KMcUNEGyNGY1x-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;strokeWidth=1;fontSize=13;fillColor=#f8cecc;" value="Open-Meteo weather API" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="iTeLIF-KMcUNEGyNGY1x-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;strokeWidth=1;fontSize=13;fillColor=#f8cecc;" value="&amp;nbsp;Authority officer" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="iTeLIF-KMcUNEGyNGY1x-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;strokeWidth=1;fontSize=13;fillColor=#f8cecc;" value="Channel Data Source" vertex="1">
+          <mxGeometry height="60" width="120" x="291" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="CYFEDtDzfJNAkEZ2fli4-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidLanes=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;startArrow=none;startFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.7264" as="geometry">
+            <Array as="points" />
+            <mxPoint x="270.5" y="220" as="sourcePoint" />
+            <mxPoint x="431.5" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CYFEDtDzfJNAkEZ2fli4-6" edge="1" parent="1" source="iTeLIF-KMcUNEGyNGY1x-6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;innerLoopWaypoints=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.333;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=none;endFill=0;endSize=7;" target="iTeLIF-KMcUNEGyNGY1x-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CYFEDtDzfJNAkEZ2fli4-7" edge="1" parent="1" source="iTeLIF-KMcUNEGyNGY1x-6" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidLanes=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3578" as="geometry">
+            <Array as="points">
+              <mxPoint x="431.5" y="210" />
+              <mxPoint x="560" y="210" />
+            </Array>
+            <mxPoint x="441" y="210" as="sourcePoint" />
+            <mxPoint x="560" y="142.64" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htRWPEIlIQ11AQxHAyFX-3" connectable="0" parent="CYFEDtDzfJNAkEZ2fli4-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Hazard map, rainfall forecast and alert details" vertex="1">
+          <mxGeometry relative="1" x="0.0007" y="-2" as="geometry">
+            <mxPoint x="53" y="-32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CYFEDtDzfJNAkEZ2fli4-13" edge="1" parent="1" source="iTeLIF-KMcUNEGyNGY1x-6" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidLanes=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="iTeLIF-KMcUNEGyNGY1x-7" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6842" as="geometry">
+            <mxPoint x="270" y="279.9990476190476" as="sourcePoint" />
+            <mxPoint x="530" y="208.63" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htRWPEIlIQ11AQxHAyFX-7" connectable="0" parent="CYFEDtDzfJNAkEZ2fli4-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Forecast request" vertex="1">
+          <mxGeometry relative="1" x="0.35" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CYFEDtDzfJNAkEZ2fli4-14" edge="1" parent="1" source="iTeLIF-KMcUNEGyNGY1x-7" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidLanes=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.309;entryY=0;entryDx=0;entryDy=0;" target="iTeLIF-KMcUNEGyNGY1x-6" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.7602" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="60" />
+              <mxPoint x="320.2" y="60" />
+            </Array>
+            <mxPoint x="210.00000000000003" y="60" as="sourcePoint" />
+            <mxPoint x="320" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htRWPEIlIQ11AQxHAyFX-1" connectable="0" parent="CYFEDtDzfJNAkEZ2fli4-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Rainfall forecast data" vertex="1">
+          <mxGeometry relative="1" x="0.1394" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CYFEDtDzfJNAkEZ2fli4-15" edge="1" parent="1" source="iTeLIF-KMcUNEGyNGY1x-8" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidLanes=1;exitX=0.589;exitY=-0.044;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="iTeLIF-KMcUNEGyNGY1x-6" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.8248" as="geometry">
+            <Array as="points">
+              <mxPoint x="550.7" y="60" />
+              <mxPoint x="391.3" y="60" />
+            </Array>
+            <mxPoint x="570" y="110" as="sourcePoint" />
+            <mxPoint x="400" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htRWPEIlIQ11AQxHAyFX-2" connectable="0" parent="CYFEDtDzfJNAkEZ2fli4-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Dashboard/ map view request" vertex="1">
+          <mxGeometry relative="1" x="0.0248" as="geometry">
+            <mxPoint x="54" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CYFEDtDzfJNAkEZ2fli4-19" edge="1" parent="1" source="iTeLIF-KMcUNEGyNGY1x-9" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidLanes=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2371" as="geometry">
+            <Array as="points">
+              <mxPoint x="291" y="377.4" />
+              <mxPoint x="200" y="377.4" />
+              <mxPoint x="200" y="250" />
+            </Array>
+            <mxPoint x="180" y="377.4" as="sourcePoint" />
+            <mxPoint x="270" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htRWPEIlIQ11AQxHAyFX-6" connectable="0" parent="CYFEDtDzfJNAkEZ2fli4-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;Channel geometry and attributes(coordinates)" vertex="1">
+          <mxGeometry relative="1" x="0.0057" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="htRWPEIlIQ11AQxHAyFX-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="&lt;b&gt;0&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="321" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="gm-NDB9ZsmCSk-Yg5Rer-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;strokeWidth=1;fontSize=13;fillColor=#f8cecc;" value="Map tile service (OpenStreetMap)" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="gm-NDB9ZsmCSk-Yg5Rer-2" edge="1" parent="1" source="gm-NDB9ZsmCSk-Yg5Rer-1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidRouting=1;libavoidLanes=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1667" as="geometry">
+            <Array as="points">
+              <mxPoint x="550" y="250" />
+            </Array>
+            <mxPoint x="500" y="280" as="sourcePoint" />
+            <mxPoint x="440" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gm-NDB9ZsmCSk-Yg5Rer-3" connectable="0" parent="gm-NDB9ZsmCSk-Yg5Rer-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Map tiles" vertex="1">
+          <mxGeometry relative="1" x="-0.5506" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mTbpXIoGGfJmVWAYSWIQ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#b85450;strokeWidth=1;fontSize=13;fillColor=#f8cecc;" value="Administrator" vertex="1">
+          <mxGeometry height="60" width="120" x="630" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="mTbpXIoGGfJmVWAYSWIQ-2" edge="1" parent="1" source="mTbpXIoGGfJmVWAYSWIQ-1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidRouting=1;libavoidLanes=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.159" as="geometry">
+            <Array as="points">
+              <mxPoint x="527" y="235" />
+              <mxPoint x="527" y="230" />
+            </Array>
+            <mxPoint x="440" y="360" as="sourcePoint" />
+            <mxPoint x="440" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mTbpXIoGGfJmVWAYSWIQ-3" connectable="0" parent="mTbpXIoGGfJmVWAYSWIQ-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="channel update request" vertex="1">
+          <mxGeometry relative="1" x="0.0053" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mTbpXIoGGfJmVWAYSWIQ-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;libavoidLanes=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.375" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="280" />
+              <mxPoint x="480" y="330" />
+            </Array>
+            <mxPoint x="440" y="280" as="sourcePoint" />
+            <mxPoint x="510" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mTbpXIoGGfJmVWAYSWIQ-6" connectable="0" parent="mTbpXIoGGfJmVWAYSWIQ-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Map tiles request" vertex="1">
+          <mxGeometry relative="1" x="0.0163" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

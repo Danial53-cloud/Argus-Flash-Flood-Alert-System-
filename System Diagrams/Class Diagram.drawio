@@ -1,0 +1,448 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="1_Class_Diagram" name="1_Class_Diagram">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Scheduler" value="&lt;b&gt;Scheduler&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F5F3FF;whiteSpace=wrap;fillColor=#F5F3FF;strokeColor=#A78BFA;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="380" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="+triggerRetrieval(): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Scheduler">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="ForecastService" value="&lt;b&gt;ForecastService&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F5F3FF;whiteSpace=wrap;fillColor=#F5F3FF;strokeColor=#A78BFA;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="580" y="0" width="380" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="+retrieveForecast(coordinates: string): Forecast" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="ForecastService">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="+validateForecast(forecast: Forecast): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="ForecastService">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="+storeForecast(forecast: Forecast): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="ForecastService">
+          <mxGeometry x="0" y="99" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="RiskEvaluationService" value="&lt;b&gt;RiskEvaluationService&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FEF2F2;whiteSpace=wrap;fillColor=#FEF2F2;strokeColor=#F87171;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="0" width="380" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="+evaluateAllChannels(forecast: Forecast):&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;RiskEvaluation[]" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluationService">
+          <mxGeometry x="0" y="57" width="380" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="+evaluateChannel(channel: Channel,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;forecast: Forecast): RiskEvaluation" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluationService">
+          <mxGeometry x="0" y="99" width="380" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="+updateAlertStatus(&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;evaluation: RiskEvaluation): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluationService">
+          <mxGeometry x="0" y="141" width="380" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="AlertService" value="&lt;b&gt;AlertService&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FEF2F2;whiteSpace=wrap;fillColor=#FEF2F2;strokeColor=#F87171;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="1740" y="0" width="380" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="+createAlert(evaluation: RiskEvaluation): Alert" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="AlertService">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="+updateAlert(alert: Alert,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;evaluation: RiskEvaluation): Alert" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="AlertService">
+          <mxGeometry x="0" y="78" width="380" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="+deactivateAlert(alert: Alert): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="AlertService">
+          <mxGeometry x="0" y="120" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="SiteSettings" value="&lt;b&gt;SiteSettings&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F0FDF4;whiteSpace=wrap;fillColor=#F0FDF4;strokeColor=#4ADE80;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="0" y="440" width="380" height="282" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="-settingId: int" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v17" value="-forecastCoordinates: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v18" value="-watchThreshold: float" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="99" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" value="-highThreshold: float" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="120" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" value="-refreshInterval: int" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="141" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" value="-staleDataLimit: int" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="162" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" value="-timezone: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="183" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v23" value="" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="204" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v24" value="+getSettings(): SiteSettings" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="228" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v25" value="+updateSettings(settings: SiteSettings): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="SiteSettings">
+          <mxGeometry x="0" y="249" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="Forecast" value="&lt;b&gt;Forecast&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F0FDFA;whiteSpace=wrap;fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="580" y="440" width="380" height="261" as="geometry" />
+        </mxCell>
+        <mxCell id="v27" value="-forecastId: int" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v28" value="-retrievedAt: datetime" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v29" value="-requestedLocation: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="99" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v30" value="-forecastPeriod: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="120" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v31" value="-precipitationValues: float[]" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="141" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v32" value="-status: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="162" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v33" value="" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="183" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v34" value="+validateResponse(): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="207" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v35" value="+markStale(): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Forecast">
+          <mxGeometry x="0" y="228" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="RiskEvaluation" value="&lt;b&gt;RiskEvaluation&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FFF7ED;whiteSpace=wrap;fillColor=#FFF7ED;strokeColor=#FB923C;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="440" width="380" height="261" as="geometry" />
+        </mxCell>
+        <mxCell id="v37" value="-evaluationId: int" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluation">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v38" value="-evaluatedAt: datetime" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluation">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v39" value="-rainfallValue: float" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluation">
+          <mxGeometry x="0" y="99" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v40" value="-riskLevel: RiskLevel" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluation">
+          <mxGeometry x="0" y="120" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v41" value="-staleFlag: boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluation">
+          <mxGeometry x="0" y="141" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v42" value="" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1" parent="RiskEvaluation">
+          <mxGeometry x="0" y="162" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v43" value="+evaluate(rainfallValue: float,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;settings: SiteSettings): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluation">
+          <mxGeometry x="0" y="186" width="380" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v44" value="+classifyRisk(settings: SiteSettings): RiskLevel" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskEvaluation">
+          <mxGeometry x="0" y="228" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="Alert" value="&lt;b&gt;Alert&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#ECFEFF;whiteSpace=wrap;fillColor=#ECFEFF;strokeColor=#22D3EE;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="1740" y="440" width="380" height="303" as="geometry" />
+        </mxCell>
+        <mxCell id="v46" value="-alertId: int" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v47" value="-forecastValue: float" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v48" value="-timeWindow: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="99" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v49" value="-riskLevel: RiskLevel" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="120" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v50" value="-createdAt: datetime" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="141" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v51" value="-isActive: boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="162" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v52" value="-staleFlag: boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="183" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v53" value="" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="204" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v54" value="+activate(): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="228" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v55" value="+deactivate(): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="249" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v56" value="+updateStatus(isActive: boolean): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Alert">
+          <mxGeometry x="0" y="270" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="RiskLevel" value="«enumeration»&lt;br&gt;&lt;b&gt;RiskLevel&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F0FDF4;whiteSpace=wrap;fillColor=#F0FDF4;strokeColor=#4ADE80;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;startSize=60;" vertex="1" parent="1">
+          <mxGeometry x="2320" y="440" width="380" height="147" as="geometry" />
+        </mxCell>
+        <mxCell id="v58" value="NORMAL" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskLevel">
+          <mxGeometry x="0" y="72" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v59" value="WATCH" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskLevel">
+          <mxGeometry x="0" y="93" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v60" value="HIGH" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="RiskLevel">
+          <mxGeometry x="0" y="114" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="DashboardService" value="&lt;b&gt;DashboardService&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#EEF2FF;whiteSpace=wrap;fillColor=#EEF2FF;strokeColor=#818CF8;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1010" width="380" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="v62" value="+getDashboardData(): object" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="DashboardService">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v63" value="+getActiveAlerts(): Alert[]" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="DashboardService">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v64" value="+getLastUpdateStatus(): string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="DashboardService">
+          <mxGeometry x="0" y="99" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="Channel" value="&lt;b&gt;Channel&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FDF4FF;whiteSpace=wrap;fillColor=#FDF4FF;strokeColor=#E879F9;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="1010" width="380" height="303" as="geometry" />
+        </mxCell>
+        <mxCell id="v66" value="-channelId: int" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v67" value="-name: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v68" value="-locationDescription: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="99" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v69" value="-geometry: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="120" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v70" value="-dataSource: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="141" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v71" value="-verificationStatus: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="162" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v72" value="-lastVerifiedAt: datetime" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="183" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v73" value="" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="204" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v74" value="+validate(): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="228" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v75" value="+isVerified(): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="249" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v76" value="+getDetails(): string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Channel">
+          <mxGeometry x="0" y="270" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="GeoJSONValidator" value="&lt;b&gt;GeoJSONValidator&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FEFCE8;whiteSpace=wrap;fillColor=#FEFCE8;strokeColor=#FACC15;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="0" y="1500" width="380" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="v78" value="+parseFile(file: File): object[]" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="GeoJSONValidator">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v79" value="+validateRecord(record: object): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="GeoJSONValidator">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="ChannelImportService" value="&lt;b&gt;ChannelImportService&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FEFCE8;whiteSpace=wrap;fillColor=#FEFCE8;strokeColor=#FACC15;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1500" width="380" height="111" as="geometry" />
+        </mxCell>
+        <mxCell id="v81" value="+importGeoJSON(file: File): string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="ChannelImportService">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v82" value="+validateChannelRecord(record: object): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="ChannelImportService">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="Administrator" value="&lt;b&gt;Administrator&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#F0FDFA;whiteSpace=wrap;fillColor=#F0FDFA;strokeColor=#2DD4BF;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="1500" width="380" height="198" as="geometry" />
+        </mxCell>
+        <mxCell id="v84" value="-username: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Administrator">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v85" value="-passwordHash: string" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Administrator">
+          <mxGeometry x="0" y="78" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v86" value="" style="line;strokeWidth=2;fillColor=none;spacingLeft=3;spacingRight=3;rotatable=0;points=[];strokeColor=inherit;" vertex="1" parent="Administrator">
+          <mxGeometry x="0" y="99" width="380" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v87" value="+login(username: string,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;password: string): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Administrator">
+          <mxGeometry x="0" y="123" width="380" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v88" value="+logout(): void" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="Administrator">
+          <mxGeometry x="0" y="165" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="ChannelService" value="&lt;b&gt;ChannelService&lt;/b&gt;" style="swimlane;html=1;fontStyle=1;fontSize=14;align=center;verticalAlign=middle;horizontal=1;childLayout=stackLayout;startSize=45;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginTop=12;marginBottom=12;stackSpacing=0;swimlaneFillColor=#FEFCE8;whiteSpace=wrap;fillColor=#FEFCE8;strokeColor=#FACC15;fontColor=#28253D;fontFamily=Recursive;strokeWidth=2;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="1">
+          <mxGeometry x="1740" y="1500" width="380" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="v90" value="+addChannel(channel: Channel): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="ChannelService">
+          <mxGeometry x="0" y="57" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="v91" value="+editChannel(channelId: int,&lt;br&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;channel: Channel): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="ChannelService">
+          <mxGeometry x="0" y="78" width="380" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="v92" value="+deleteChannel(channelId: int): boolean" style="text;fontSize=14;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=12;spacingBottom=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Recursive;fontColor=#28253D;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1" parent="ChannelService">
+          <mxGeometry x="0" y="120" width="380" height="21" as="geometry" />
+        </mxCell>
+        <mxCell id="e93" value="has evaluations" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=1.0000;entryDx=0;entryDy=0;fontSize=14;startArrow=diamondThin;startFill=1;startSize=18;endArrow=none;" edge="1" parent="1" source="Channel" target="RiskEvaluation">
+          <mxGeometry relative="1" as="geometry" x="-0.579" />
+        </mxCell>
+        <mxCell id="e93m0" value="1" style="edgeLabel;resizable=0;labelBackgroundColor=none;spacing=8;align=right;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;fontSize=14;" vertex="1" connectable="0" parent="e93">
+          <mxGeometry x="-1" relative="1" as="geometry">
+            <mxPoint x="22" y="-32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e93m2" value="0..*" style="edgeLabel;resizable=0;labelBackgroundColor=none;spacing=8;align=right;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;fontSize=14;" vertex="1" connectable="0" parent="e93">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="22" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e94" value="has alerts" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.8200;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.6500;entryY=1.0000;entryDx=0;entryDy=0;fontSize=14;startArrow=diamondThin;startFill=1;startSize=18;endArrow=none;" edge="1" parent="1" source="Channel" target="Alert">
+          <mxGeometry relative="1" as="geometry" x="-0.348">
+            <Array as="points">
+              <mxPoint x="1471.6" y="905" />
+              <mxPoint x="1987" y="905" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e94m0" value="1" style="edgeLabel;resizable=0;labelBackgroundColor=none;spacing=8;align=right;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;fontSize=14;" vertex="1" connectable="0" parent="e94">
+          <mxGeometry x="-1" relative="1" as="geometry">
+            <mxPoint x="22" y="-32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e94m2" value="0..*" style="edgeLabel;resizable=0;labelBackgroundColor=none;spacing=8;align=right;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;fontSize=14;" vertex="1" connectable="0" parent="e94">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="22" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e95" value="used in&lt;br&gt;evaluations" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1.0000;exitY=0.6513;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.6513;entryDx=0;entryDy=0;fontSize=14;startArrow=none;endArrow=none;" edge="1" parent="1" source="Forecast" target="RiskEvaluation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e95m0" value="1" style="edgeLabel;resizable=0;labelBackgroundColor=none;spacing=8;align=right;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;fontSize=14;" vertex="1" connectable="0" parent="e95">
+          <mxGeometry x="-1" relative="1" as="geometry">
+            <mxPoint x="30" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e95m2" value="0..*" style="edgeLabel;resizable=0;labelBackgroundColor=none;spacing=8;align=right;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;fontSize=14;" vertex="1" connectable="0" parent="e95">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="-30" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e96" value="raises" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1.0000;exitY=0.6513;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5611;entryDx=0;entryDy=0;fontSize=14;startArrow=none;endArrow=none;" edge="1" parent="1" source="RiskEvaluation" target="Alert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e96m0" value="1" style="edgeLabel;resizable=0;labelBackgroundColor=none;spacing=8;align=right;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;fontSize=14;" vertex="1" connectable="0" parent="e96">
+          <mxGeometry x="-1" relative="1" as="geometry">
+            <mxPoint x="30" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e96m2" value="0..1" style="edgeLabel;resizable=0;labelBackgroundColor=none;spacing=8;align=right;verticalAlign=bottom;fontFamily=Recursive;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;fontSize=14;" vertex="1" connectable="0" parent="e96">
+          <mxGeometry x="1" relative="1" as="geometry">
+            <mxPoint x="-30" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e97" value="triggers" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1.0000;exitY=0.4444;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.3030;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="Scheduler" target="ForecastService">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e98" value="starts&lt;br&gt;evaluation" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1.0000;exitY=0.3030;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.2051;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="ForecastService" target="RiskEvaluationService">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e99" value="delegates&lt;br&gt;alerts" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1.0000;exitY=0.3590;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.4575;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="RiskEvaluationService" target="AlertService">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e100" value="reads settings" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.1800;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.3500;entryY=0.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="ForecastService" target="SiteSettings">
+          <mxGeometry relative="1" as="geometry" x="0.024">
+            <Array as="points">
+              <mxPoint x="648.4" y="385" />
+              <mxPoint x="133" y="385" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e101" value="reads settings" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.0800;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.7000;entryY=0.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="RiskEvaluationService" target="SiteSettings">
+          <mxGeometry relative="1" as="geometry" x="0.632">
+            <Array as="points">
+              <mxPoint x="1190.4" y="320" />
+              <mxPoint x="266" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e102" value="stores forecasts" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="ForecastService" target="Forecast">
+          <mxGeometry relative="1" as="geometry" x="-0.234" />
+        </mxCell>
+        <mxCell id="e103" value="reads forecasts" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.2500;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.8000;entryY=0.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="RiskEvaluationService" target="Forecast">
+          <mxGeometry relative="1" as="geometry" x="0.269">
+            <Array as="points">
+              <mxPoint x="1255" y="355" />
+              <mxPoint x="884" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e104" value="creates evaluations" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5500;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5500;entryY=0.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="RiskEvaluationService" target="RiskEvaluation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e105" value="updates alerts" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.8800;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.2000;entryY=0.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="RiskEvaluationService" target="Alert">
+          <mxGeometry relative="1" as="geometry" x="0.094">
+            <Array as="points">
+              <mxPoint x="1494.4" y="375" />
+              <mxPoint x="1816" y="375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e106" value="manages alerts" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.6000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.6000;entryY=0.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="AlertService" target="Alert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e107" value="reads channels" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.0000;exitY=0.7692;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.1320;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="RiskEvaluationService" target="Channel">
+          <mxGeometry relative="1" as="geometry" x="0.538">
+            <Array as="points">
+              <mxPoint x="1090" y="150" />
+              <mxPoint x="1090" y="1050" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e108" value="gets channel&lt;br&gt;data" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1.0000;exitY=0.7576;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.3300;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="DashboardService" target="Channel">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e109" value="gets risk information" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.3000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.2000;entryY=1.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="DashboardService" target="RiskEvaluation">
+          <mxGeometry relative="1" as="geometry" x="-0.495">
+            <Array as="points">
+              <mxPoint x="694" y="935" />
+              <mxPoint x="1236" y="935" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e110" value="gets active alerts" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.7000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.2500;entryY=1.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="DashboardService" target="Alert">
+          <mxGeometry relative="1" as="geometry" x="0.185">
+            <Array as="points">
+              <mxPoint x="846" y="970" />
+              <mxPoint x="1835" y="970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e111" value="validates&lt;br&gt;with" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.0000;exitY=0.4505;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.4505;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="ChannelImportService" target="GeoJSONValidator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e112" value="creates channels" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.2500;entryY=1.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="ChannelImportService" target="Channel">
+          <mxGeometry relative="1" as="geometry" x="-0.315">
+            <Array as="points">
+              <mxPoint x="770" y="1420" />
+              <mxPoint x="1255" y="1420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e113" value="manages channels" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.4000;exitY=0.0000;exitDx=0;exitDy=0;entryX=0.7500;entryY=1.0000;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="ChannelService" target="Channel">
+          <mxGeometry relative="1" as="geometry" x="-0.142">
+            <Array as="points">
+              <mxPoint x="1892" y="1420" />
+              <mxPoint x="1445" y="1420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e114" value="imports&lt;br&gt;via" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.0000;exitY=0.4040;exitDx=0;exitDy=0;entryX=1.0000;entryY=0.7207;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="Administrator" target="ChannelImportService">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e115" value="manages&lt;br&gt;via" style="curved=0;endSize=9;jumpStyle=arc;jumpSize=12;strokeColor=#000000;html=1;labelBackgroundColor=#ffffff;fontFamily=Recursive;fontColor=#28253D;strokeWidth=2;dashPattern=2 2;fixDash=1;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=1.0000;exitY=0.4040;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5229;entryDx=0;entryDy=0;fontSize=14;endArrow=open;startArrow=none;dashed=1;" edge="1" parent="1" source="Administrator" target="ChannelService">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v116" value="CLASS DIAGRAM" style="rounded=0;whiteSpace=wrap;html=1;fontSize=17;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="-90" width="300" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
