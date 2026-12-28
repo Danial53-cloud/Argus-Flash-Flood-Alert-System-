@@ -80,3 +80,6 @@ Documentation: Records the data sources and methodology used to identify flood-p
 | 2 | Shumaila Nawaz | NUM-BSCS-2025-53 | [@Shumaila36274](https://github.com/Shumaila36274) |
 | 3 | Syed Danial Hassan | NUM-BSCS-2025-56 | [@Danial53-cloud](https://github.com/Danial53-cloud) |
 | 4 | Syed Saeed Raza Shah | NUM-BSCS-2025-57 | [@SaeedRaza114](https://github.com/SaeedRaza114) |
+
+## 7. Figma Prototype Link
+https://www.figma.com/proto/ELt2KTbLBLWRwNdqNBmRh2/ARGUS?node-id=2-10&t=bV4c21OVVigXpP0G-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A10
